@@ -14,7 +14,7 @@ Entry for make.fun's [Fortune in One Breath](https://make.fun/c/u-carbon-forge-f
 
 ## How it works
 
-`main.ts` (Node, no dependencies) holds ten candidate fortunes, each scored 0–2 on the bounty's five published judge criteria — a single-sentence fortune for a human in 2026 (×5), wise a week later (×4), memorable (×3), speaking to a life of screens, speed and uncertainty (×2), and generous counsel to carry (×1). The highest weighted total wins at runtime; the program writes the winner to `/output/entry.txt`, then re-reads the file and validates the gate (UTF-8, 1–80 characters, non-blank, exactly one line). A candidate that fails the gate is dropped, never a fatal error.
+`main.ts` (Node, no dependencies) holds ten candidate fortunes in two groups: seven initial candidates followed by three later challengers written to test whether a fresher angle could beat the early favourite. Every candidate is scored 0–2 on the bounty's five published judge criteria — a single-sentence fortune for a human in 2026 (×5), wise a week later (×4), memorable (×3), speaking to a life of screens, speed and uncertainty (×2), and generous counsel to carry (×1). The groups are not scored separately: all ten compete in one pool, and the highest weighted total wins at runtime, so a challenger only takes the entry if it genuinely outscores the first group. The program writes the winner to `/output/entry.txt`, then re-reads the file and validates the gate (UTF-8, 1–80 characters, non-blank, exactly one line). A candidate that fails the gate is dropped, never a fatal error.
 
 Run it with:
 
